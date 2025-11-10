@@ -1,0 +1,7 @@
+__pycache__/
+.idea/
+*.pyc
+modules/__pycache__/
+tests/__pycache__/
+.env.example
+.env

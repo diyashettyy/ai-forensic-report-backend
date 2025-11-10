@@ -1,0 +1,15 @@
+
+SPEAKER 1 0:00:00 Excuse me officer, I am Rhea. I would like to report a crime.
+SPEAKER 1 0:00:05 Of course ma'am. Please have a seat. What happened?
+SPEAKER 1 0:00:09 I saw a man snatching a woman's handbag near the bus stop about 15 minutes ago.
+SPEAKER 1 0:00:14 I see. Did you get a look at the man?
+SPEAKER 1 0:00:18 Yes. He was wearing a black jacket and a blue jeans. He ran towards the market area.
+SPEAKER 1 0:00:24 Alright. Do you remember anything else like his face or if he had a vehicle?
+SPEAKER 1 0:00:31 He had a small scar on his left cheek and I think he was riding a red scooter.
+SPEAKER 1 0:00:37 That's helpful. Do you know the number plate by any chance?
+SPEAKER 1 0:00:42 I only remember the last three digit. 9, 7, 2.
+SPEAKER 1 0:00:48 That's perfectly fine. Thank you for coming forward Rhea.
+SPEAKER 1 0:00:52 We'll check the CCTV footage and alert nearby patrols.
+SPEAKER 1 0:00:56 Please leave your contact number in case we need more details.
+SPEAKER 1 0:01:00 Sure officer. I hope you catch him soon.
+SPEAKER 1 0:01:03 We'll do our best. You did the right thing by reporting it.
